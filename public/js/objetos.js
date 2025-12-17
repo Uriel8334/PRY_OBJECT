@@ -40,7 +40,6 @@ check_mayor_edad.checked = (persona.edad >= 18) ? true : false;
 var btn_actualizar = document.getElementById("btn_actualizar");
 
 btn_actualizar.addEventListener('click', function (event) {
-    datos_persona = document.getElementById('datos_persona');
 
     persona.nombres = txt_nombres.value;
     persona.apellidos = txt_apellidos.value;
